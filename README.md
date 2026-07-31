@@ -1,0 +1,1 @@
+Este repositorio reúne ejercicios prácticos de BPMN 2.0 realizados para fortalecer el análisis y modelado de procesos de negocio. Incluye procesos de compras, ventas, gestión de incidencias, atención de mesa de ayuda y otros escenarios comunes en proyectos de TI.
